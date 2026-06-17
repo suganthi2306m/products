@@ -4,7 +4,7 @@ import {useState,useEffect} from "react";
 import ProductCard from "@/components/ProductCard";
 import {Product} from "@/types/product";
 
-const ITEMS_PER_PAGE = 6;
+const ITEMS_PER_PAGE = 8;
 
 
 export default function ProductList({products}:{products:Product[]}){
@@ -49,6 +49,7 @@ export default function ProductList({products}:{products:Product[]}){
 
         return(
            <div>
+
 
             <div className="flex gap-4 mb-5">
             <input className="border p-3 w-full mb-5 rounded"     placeholder="Search products" value={search} onChange={(e)=>setSearch(e.target.value)}/>
